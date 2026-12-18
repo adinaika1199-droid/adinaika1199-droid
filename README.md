@@ -1,68 +1,63 @@
-# ✦ ADINA — Frontend Developer
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Montserrat&weight=600&size=25&duration=3000&pause=1000&color=C0C0C0&center=true&vCenter=true&width=600&lines=Hello%2C+I](https://readme-typing-svg.demolab.com?font=Montserrat\&weight=600\&size=25\&duration=3000\&pause=1000\&color=C0C0C0\&center=true\&vCenter=true\&width=600\&lines=Hello%2C+I)'m+Adina+%F0%9F%91%8B;Frontend+Developer+in+Progress;Building+Beautiful+Digital+Experiences;Turning+Ideas+Into+Reality" /> \</p>
+# ✦ ADINA — FRONTEND DEVELOPER
 
-\<p align="center">   \<b>Creative mind. Clean code. Beautiful interfaces.\</b> \</p>
+### Welcome to my GitHub profile! 👋
+
+**Creative mind. Clean code. Beautiful interfaces.**
 
 ---
 
 ## ✧ ABOUT ME
 
-Hi! I'm **Adina**, a beginner Frontend Developer from Bishkek, Kyrgyzstan.
+Hello! I'm **Adina**, a Frontend Developer from Bishkek, Kyrgyzstan.
 
 - 💻 Learning Frontend Development
-- ✨ Passionate about modern and elegant UI/UX
-- 🚀 Building creative web applications
-- 📚 Always learning new technologies
-- 🎯 My goal is to become a professional developer
+- 🎨 Interested in modern UI/UX design
+- ⚡ Building interactive web applications
+- 🚀 Exploring new technologies
+- ✨ Turning creative ideas into reality
 
 ---
 
-## ✧ TECH STACK
+## ✧ MY TECH STACK
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,react,redux,vite,python,firebase,git,github,vscode&theme=dark](https://skillicons.dev/icons?i=html,css,js,react,redux,vite,python,firebase,git,github,vscode\&theme=dark)" />
-\</p>
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Redux](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ---
 
-## ✧ MY PROJECTS
+## ✧ FEATURED PROJECTS
 
-| Project          | Description                       |
-| ---------------- | --------------------------------- |
-| 🌿 GREEN WORLD   | Plant care and gardening platform |
-| 🍽️ LAVENZA      | Modern restaurant website         |
-| 👗 NOOR BOUTIQUE | Elegant fashion platform          |
-| 🎬 FREE CINEMA   | Movie discovery platform          |
-| 🚘 AUTO LUXE     | Luxury automotive concept         |
+| Project | Description |
+|:---|:---|
+| 🌿 GREEN WORLD | Plant care platform |
+| 🍽️ LAVENZA | Modern restaurant website |
+| 👗 NOOR BOUTIQUE | Fashion e-commerce |
+| 🎬 FREE CINEMA | Movie discovery platform |
+| 🚘 AUTO LUXE | Luxury automotive website |
 
 ---
 
 ## ✧ GITHUB STATISTICS
 
-\<p align="center">
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=adinaika1199-droid&show_icons=true&theme=transparent&hide_border=true&title_color=C0C0C0&icon_color=C0C0C0&text_color=FFFFFF](https://github-readme-stats.vercel.app/api?username=adinaika1199-droid\&show_icons=true\&theme=transparent\&hide_border=true\&title_color=C0C0C0\&icon_color=C0C0C0\&text_color=FFFFFF)" />
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=adinaika1199-droid&layout=compact&theme=transparent&hide_border=true&title_color=C0C0C0&text_color=FFFFFF](https://github-readme-stats.vercel.app/api/top-langs/?username=adinaika1199-droid\&layout=compact\&theme=transparent\&hide_border=true\&title_color=C0C0C0\&text_color=FFFFFF)" />
-\</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=adinaika1199-droid&show_icons=true&theme=transparent&hide_border=true&title_color=C0C0C0&icon_color=C0C0C0&text_color=FFFFFF)
 
-\<p align="center">
-&#x20; \<img width="90%" src="[https://github-readme-streak-stats.herokuapp.com/?user=adinaika1199-droid&theme=transparent&hide_border=true&ring=C0C0C0&fire=C0C0C0&currStreakLabel=C0C0C0](https://github-readme-streak-stats.herokuapp.com/?user=adinaika1199-droid\&theme=transparent\&hide_border=true\&ring=C0C0C0\&fire=C0C0C0\&currStreakLabel=C0C0C0)" />
-\</p>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=adinaika1199-droid&layout=compact&theme=transparent&hide_border=true&title_color=C0C0C0&text_color=FFFFFF)
 
 ---
 
-## ✧ CONNECT WITH ME
+## ✧ MY PHILOSOPHY
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/adinaika1199-droid](https://github.com/adinaika1199-droid)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+*Dream big. Build beautifully. Keep learning.*
 
-\<p align="center">
-&#x20; \<i>"Dream big. Build beautifully. Keep learning."\</i>
-\</p>
+---
 
-\<p align="center">
-&#x20; ✦ THANK YOU FOR VISITING MY PROFILE ✦
-\</p>
+⭐ Thank you for visiting my profile!
+
