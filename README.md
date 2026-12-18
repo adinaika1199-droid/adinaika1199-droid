@@ -1,9 +1,7 @@
 
 <!-- ✦ ADINA PROFILE ✦ -->
 
-<p align="center">
-  <img src="./images/adina-banner.png" width="100%" alt="ADINA Banner"/>
-</p>
+
 
 <h1 align="center">✦ ADINA ✦</h1>
 
